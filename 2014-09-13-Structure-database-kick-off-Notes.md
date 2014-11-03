@@ -82,19 +82,19 @@ Another spot discussion:
 Schedule
 
 October
-  basic geo fields
-  shear zone  fields
-  strabo Air UI mockup
-  Jason work on REST API
+- basic geo fields
+- shear zone  fields
+- strabo Air UI mockup
+- Jason work on REST API
 
 November
-     faults meeting, Nov. 1-2
-     Windows, working prototype for UI
+- faults meeting, Nov. 1-2
+- Windows, working prototype for UI
 
 December 1
-fault templates
-Dec 31 strabo mobile Air create point, preconfigured for basic strike and dip spot, notes spot 
-AGU town hall, microstructure
+- fault templates
+- Dec 31 strabo mobile Air create point, preconfigured for basic strike and dip spot, notes spot 
+- AGU town hall, microstructure
 
 January
 - mini field camp
