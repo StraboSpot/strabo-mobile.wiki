@@ -1,0 +1,4 @@
+Currently (2015-05-01), when a spot is created in mobile, it gets a temporary ID on the device. When the data are uploaded to the server, all data existing for the project to which the data are assigned are deleted on the server. All IDs in the uploaded data are reassigned by the server, updating any foreign keys as well to maintain links. 
+NOTE_-- if the data were downloaded from the server, the IDs that the server had are replaced when the data are uploaded again. Thus if there are links between data in different projects they will be broken.
+
+Need to think through the assignment and maintenance of identifiers. 
