@@ -1,1 +1,1 @@
-Welcome to the strabo-mobile wiki!
+Welcome to the strabo-mobile wiki!!
