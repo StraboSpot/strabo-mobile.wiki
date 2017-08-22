@@ -19,17 +19,17 @@ The following notes were compiled during the McCall, Idaho field trip in August,
     enable offline logins. (see feature request below)
  5. Images are severely downgraded, especially panoramas loaded from
     photo roll. Should we allow the option to not downgrade, or perhaps
-    not downgrade at all?
+    not downgrade at all? See issue [214](https://github.com/StraboSpot/strabo-mobile/issues/214)
  6. When taking a photo from within the Strabo app, the image is cropped
     square, but users would prefer them to keep their aspect ratio. Not
-    sure why they are cropped.
+    sure why they are cropped. See issue [266](https://github.com/StraboSpot/strabo-mobile/issues/266)
  7. When collecting data (an orientation for example) users often placed
     their devices down to more-closely examine things. If the device
     (iPad) went to sleep, any data saved on the current (orientation)
     page would be cleared and they would lose their progress. Maybe we
     should investigate adding a manual 'save' button or even add event
     handlers to each input to prevent this?
- 8. All rakes are plotting straight north on the map.
+ 8. All rakes are plotting straight north on the map. See issue [375](https://github.com/StraboSpot/strabo-mobile/issues/375)
 
 ## Feature Requests
 
@@ -39,7 +39,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  2. Add a manual "save" button. (and possibly event handlers to all
     inputs?) to prevent losing data when device goes to sleep.
  3. Add manual calibration button for compass. Not sure if we have
-    access to this functionality.
+    access to this functionality. See issue [304](https://github.com/StraboSpot/strabo-mobile/issues/304)
  4. Add new tag type "Rosetta" just above "other" - per Basil
  5. Add ability to zoom into image when viewing via the app.
  6. Add colored bars to top of the spot page (just like in spots list)
@@ -47,12 +47,12 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  7. Separate rock types and tags. (per Basil)
  8. Set spot radius to meters and remove option of supplying unit.
  9. Add "Manually Crosscuts" and "Merges With" relationship types.
- 10. Add a "zoom to downloaded tiles" option just like "zoom to extent of spots" option.
+ 10. Add a "zoom to downloaded tiles" option just like "zoom to extent of spots" option. See issue [49](https://github.com/StraboSpot/strabo-mobile/issues/49)
 
 ## Feature Requests (Future)
 
  1. Add ability to transfer maps to others' devices in the field via
-    airdrop or bluetooth.
+    airdrop or bluetooth. See issue [313](https://github.com/StraboSpot/strabo-mobile/issues/313)
  2. While in a spot, add ability to see all "child" data (nested spots'
     data).
  3. Add nesting spot naming convention. For example, if you add a nested
