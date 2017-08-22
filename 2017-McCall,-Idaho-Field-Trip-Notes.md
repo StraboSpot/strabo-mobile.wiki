@@ -20,19 +20,16 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  5. Images are severely downgraded, especially panoramas loaded from
     photo roll. Should we allow the option to not downgrade, or perhaps
     not downgrade at all?
- 6. If you start from the app closed, open the app, go to spots list,
-    press + for new spot, and press set to my location, nothing happens.
-    It's as though location services haven't started yet.
- 7. When taking a photo from within the Strabo app, the image is cropped
+ 6. When taking a photo from within the Strabo app, the image is cropped
     square, but users would prefer them to keep their aspect ratio. Not
     sure why they are cropped.
- 8. When collecting data (an orientation for example) users often placed
+ 7. When collecting data (an orientation for example) users often placed
     their devices down to more-closely examine things. If the device
     (iPad) went to sleep, any data saved on the current (orientation)
     page would be cleared and they would lose their progress. Maybe we
     should investigate adding a manual 'save' button or even add event
     handlers to each input to prevent this?
- 9. All rakes are plotting straight north on the map.
+ 8. All rakes are plotting straight north on the map.
 
 ## Feature Requests
 
