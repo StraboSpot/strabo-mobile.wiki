@@ -1,6 +1,6 @@
 The following notes were compiled during the McCall, Idaho field trip in August, 2017 by Basil Tikoff and Jason Ash. Tasks are divided into three groups: bugs, feature requests, and future feature requests. Future feature requests are for future development while bugs and feature requests should be worked on first.
 
-# Bugs
+## Bugs
 
  1. Offline tile downloads are extremely buggy. Often times the download
     would display a success message but no tiles would appear on the
@@ -34,7 +34,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
     handlers to each input to prevent this?
  9. All rakes are plotting straight north on the map.
 
-# Feature Requests
+## Feature Requests
 
  1. Ability to login while offline. Jason will work on this. When user
     logs in while online, store encrypted credentials locally. When
@@ -52,7 +52,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  9. Add "Manually Crosscuts" and "Merges With" relationship types.
  10. Add a "zoom to downloaded tiles" option just like "zoom to extent of spots" option.
 
-# Feature Requests (Future)
+## Feature Requests (Future)
 
  1. Add ability to transfer maps to others' devices in the field via
     airdrop or bluetooth.
