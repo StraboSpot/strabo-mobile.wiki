@@ -50,6 +50,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  7. Separate rock types and tags. (per Basil)
  8. Set spot radius to meters and remove option of supplying unit.
  9. Add "Manually Crosscuts" and "Merges With" relationship types.
+ 10. Add a "zoom to downloaded tiles" option just like "zoom to extent of spots" option.
 
 # Feature Requests (Future)
 
