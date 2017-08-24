@@ -20,9 +20,9 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  - [ ] 5. Images are severely downgraded, especially panoramas loaded from
     photo roll. Should we allow the option to not downgrade, or perhaps
     not downgrade at all? See issue [214](https://github.com/StraboSpot/strabo-mobile/issues/214)
- - [ ] 6. When taking a photo from within the Strabo app, the image is cropped
+ - [x] 6. ~~When taking a photo from within the Strabo app, the image is cropped
     square, but users would prefer them to keep their aspect ratio. Not
-    sure why they are cropped. See issue [266](https://github.com/StraboSpot/strabo-mobile/issues/266)
+    sure why they are cropped.~~ DONE 8/24/17 See issue [266](https://github.com/StraboSpot/strabo-mobile/issues/266)
  - [ ] 7. When collecting data (an orientation for example) users often placed
     their devices down to more-closely examine things. If the device
     (iPad) went to sleep, any data saved on the current (orientation)
