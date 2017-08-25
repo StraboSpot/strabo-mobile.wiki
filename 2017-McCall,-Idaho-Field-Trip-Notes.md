@@ -12,11 +12,11 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  - [ ] 3. While on image basemap, if you click on a spot and then click the
     back arrow, you are taken to the main map. You should be taken back
     to the image basemap.
- - [ ] 4. A few times, users got logged out of the Strabo app, either by
+ - [ ] 4. ~~A few times, users got logged out of the Strabo app, either by
     accident or by iOS crashes. This resulted in them not having access
     to any existing data for the rest of the day. Users should have
     access to their data even though logged out, or perhaps we should
-    enable offline logins. (see feature request below)
+    enable offline logins.~~ (back burner/not applicable)
  - [ ] 5. Images are severely downgraded, especially panoramas loaded from
     photo roll. Should we allow the option to not downgrade, or perhaps
     not downgrade at all? See issue [214](https://github.com/StraboSpot/strabo-mobile/issues/214)
@@ -33,9 +33,9 @@ The following notes were compiled during the McCall, Idaho field trip in August,
 
 ## Feature Requests
 
- - [ ] 1. Ability to login while offline. Jason will work on this. When user
+ - [ ] 1. ~~Ability to login while offline. Jason will work on this. When user
     logs in while online, store encrypted credentials locally. When
-    trying to login while offline, look at stored credentials.
+    trying to login while offline, look at stored credentials.~~ (back burner)
  - [ ] 2. Add a manual "save" button. (and possibly event handlers to all
     inputs?) to prevent losing data when device goes to sleep.
  - [ ] 3. Add manual calibration button for compass. Not sure if we have
@@ -48,6 +48,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  - [ ] 8. Set spot radius to meters and remove option of supplying unit.
  - [ ] 9. Add "Manually Crosscuts" and "Merges With" relationship types.
  - [x] 10. ~~Add a "zoom to downloaded tiles" option just like "zoom to extent of spots" option.~~ DONE 8/23/17 See issue [49](https://github.com/StraboSpot/strabo-mobile/issues/49)
+ - [ ] 11. Add CSV loader with same functionality as Shapefile loader but for tabular CSV files.
 
 ## Feature Requests (Future)
 
@@ -78,6 +79,6 @@ The following notes were compiled during the McCall, Idaho field trip in August,
      strike/dip, spot id, sample id, etc... or to turn off labels
      completely.
  - [ ] 11. Add tree view to spots list, showing nested samples under parents.
- - [ ] 12. Add compass to all measurements: Folds and Boudinage.
+ - [ ] 12. Add compass to all measurements: Folds and Boudinage. (ask Basil)
  - [ ] 13. Add help buttons throughout app.
  - [ ] 14. For folds, display a popup of icons. (ask Basil)
