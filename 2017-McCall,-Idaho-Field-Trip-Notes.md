@@ -82,3 +82,4 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  - [ ] 12. Add compass to all measurements: Folds and Boudinage. (ask Basil)
  - [ ] 13. Add help buttons throughout app.
  - [ ] 14. For folds, display a popup of icons. (ask Basil)
+ - [ ] 15. Add "share" button to data backup files. (per Allen's request)
