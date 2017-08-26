@@ -9,7 +9,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
     of base64 encoding tiles?
  - [ ] 2. While offline, unavailable tilesets should not be displayed. Users
     were confused about this issue.
- - [ ] 3. While on image basemap, if you click on a spot and then click the
+ - [ ] 3. While on the main map, click on a spot that has an image basemap. If you click on a spot on the image basemap to see its details and then click the
     back arrow, you are taken to the main map. You should be taken back
     to the image basemap.
  - [ ] 4. ~~A few times, users got logged out of the Strabo app, either by
