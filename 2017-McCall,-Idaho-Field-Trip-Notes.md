@@ -46,7 +46,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
     that shows what data has been entered.
  - [ ] 7. Separate rock types and tags. (per Basil)
  - [ ] 8. Set spot radius to meters and remove option of supplying unit.
- - [ ] 9. Add "Manually Crosscuts" and "Merges With" relationship types.
+ - [ ] 9. Add "Mutually Crosscuts" and "Merges With" relationship types.
  - [x] 10. ~~Add a "zoom to downloaded tiles" option just like "zoom to extent of spots" option.~~ DONE 8/23/17 See issue [49](https://github.com/StraboSpot/strabo-mobile/issues/49)
  - [ ] 11. Add CSV loader with same functionality as Shapefile loader but for tabular CSV files.
 
