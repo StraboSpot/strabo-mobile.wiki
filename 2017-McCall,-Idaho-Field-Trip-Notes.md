@@ -12,7 +12,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
  - [ ] 3. While on the main map, click on a spot that has an image basemap. If you click on a spot on the image basemap to see its details and then click the
     back arrow, you are taken to the main map. You should be taken back
     to the image basemap.
- - [ ] 4. ~~A few times, users got logged out of the Strabo app, either by
+ - [x] 4. ~~A few times, users got logged out of the Strabo app, either by
     accident or by iOS crashes. This resulted in them not having access
     to any existing data for the rest of the day. Users should have
     access to their data even though logged out, or perhaps we should
@@ -33,7 +33,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
 
 ## Feature Requests
 
- - [ ] 1. ~~Ability to login while offline. Jason will work on this. When user
+ - [x] 1. ~~Ability to login while offline. Jason will work on this. When user
     logs in while online, store encrypted credentials locally. When
     trying to login while offline, look at stored credentials.~~ (back burner)
  - [ ] 2. Add a manual "save" button. (and possibly event handlers to all
@@ -46,7 +46,7 @@ The following notes were compiled during the McCall, Idaho field trip in August,
     that shows what data has been entered.
  - [ ] 7. Separate rock types and tags. (per Basil)
  - [ ] 8. Set spot radius to meters and remove option of supplying unit.
- - [ ] 9. Add "Mutually Crosscuts" and "Merges With" relationship types.
+ - [x] 9. ~~Add "Mutually Crosscuts" and "Merges With" relationship types.~~
  - [x] 10. ~~Add a "zoom to downloaded tiles" option just like "zoom to extent of spots" option.~~ DONE 8/23/17 See issue [49](https://github.com/StraboSpot/strabo-mobile/issues/49)
  - [ ] 11. Add CSV loader with same functionality as Shapefile loader but for tabular CSV files.
 
