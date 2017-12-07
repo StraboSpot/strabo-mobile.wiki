@@ -4,6 +4,8 @@ Notes:
 `modified_timestamp is unix_time + milliseconds for a total of 13 digits.`
 
 `id is unix_time + 4 random integers for a total of 14 digits.`
+
+`All API calls use HTTP Basic Auth for authentication`
 ## First, create a project...
 
 `POST https://strabospot.org/db/project`
