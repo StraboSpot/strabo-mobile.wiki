@@ -48,35 +48,52 @@ Notes:
          "geometry":{
             "type":"Point",
             "coordinates":[
-               -97.67959707921358,
-               38.576863618037294
+               -97.67941037592203,
+               38.5767240414678
             ]
          },
          "properties":{
-            "date":"2017-12-07T20:29:06.000Z",
-            "time":"2017-12-07T20:29:06.000Z",
-            "id":15126785461116,
-            "name":"My Test Spot",
-            "modified_timestamp":1512678602405,
+            "date":"2017-12-08T02:37:04.000Z",
+            "time":"2017-12-08T02:37:04.000Z",
+            "id":15127006246996,
+            "name":"15127006246996",
+            "modified_timestamp":1512700893733,
             "orientation_data":[
                {
                   "type":"planar_orientation",
-                  "id":15126785592652,
-                  "label":"Plane here",
-                  "strike":22,
-                  "dip_direction":55,
-                  "dip":53,
-                  "associated_orientation":[
-                     {
-                        "type":"linear_orientation",
-                        "id":15126785811923,
-                        "label":"Associated line here",
-                        "trend":44,
-                        "plunge":12,
-                        "rake":53,
-                        "rake_calculated":"no"
-                     }
-                  ]
+                  "id":15127006596617,
+                  "label":"Plane label",
+                  "strike":12,
+                  "dip_direction":23,
+                  "dip":34,
+                  "quality":"4",
+                  "feature_type":"fault",
+                  "fault_or_sz_type":"sinistral_normal",
+                  "movement":"ne_side_up",
+                  "movement_justification":[
+                     "offset_bedding"
+                  ],
+                  "directional_indicators":[
+                     "riedel_shear"
+                  ],
+                  "movement_amount_m":1,
+                  "movement_amount_qualifier":"maximum_amount",
+                  "thickness":0.5,
+                  "length":12,
+                  "notes":"Notes here"
+               },
+               {
+                  "type":"linear_orientation",
+                  "id":15127008204398,
+                  "label":"Line label",
+                  "trend":12,
+                  "plunge":23,
+                  "rake":34,
+                  "rake_calculated":"yes",
+                  "quality":"4",
+                  "feature_type":"pencil_cleav",
+                  "defined_by":"Defined by here",
+                  "notes":"Line notes here"
                }
             ]
          }
