@@ -56,7 +56,10 @@ Notes:
             "date":"2017-12-08T02:37:04.000Z",
             "time":"2017-12-08T02:37:04.000Z",
             "id":15127006246996,
-            "name":"15127006246996",
+            "name":"my spot name",
+            "spot_radius":123,
+            "altitude":55,
+            "notes":Spot notes here,
             "modified_timestamp":1512700893733,
             "orientation_data":[
                {
