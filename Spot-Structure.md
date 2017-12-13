@@ -2,6 +2,10 @@ Below is a detailed description of all possible Spot properties and values
 
 ```json
 {
+  "name": "Name of Spot (Optional)"
+  "spot_radius": Radius of spot in Meters (Optional),
+  "altitude": Altitude of spot in Meters (Optional),
+  "notes": "Notes pertaining to spot (Optional)"
   "geometry": {
     "coordinates": {},
     "type": "one of [Point, MultiPoint, LineString, MultiLineString, Polygon, MultiPolygon]"
