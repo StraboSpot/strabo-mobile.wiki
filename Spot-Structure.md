@@ -2,6 +2,7 @@ Below is a detailed description of all possible Spot properties and values
 
 ```json
 {
+  "id": "ID of the spot (unix_time + 4 random integers for a total of 14 digits.)",
   "name": "Name of Spot (String) (Optional)",
   "spot_radius": "Radius of spot in Meters (Numeric) (Optional)",
   "altitude": "Altitude of spot in Meters (Numeric) (Optional)",
