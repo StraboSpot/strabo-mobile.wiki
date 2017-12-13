@@ -59,7 +59,7 @@ Notes:
             "name":"my spot name",
             "spot_radius":123,
             "altitude":55,
-            "notes":Spot notes here,
+            "notes":"Spot notes here",
             "modified_timestamp":1512700893733,
             "orientation_data":[
                {
