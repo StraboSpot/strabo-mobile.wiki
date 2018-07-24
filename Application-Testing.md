@@ -53,5 +53,4 @@ If you have any questions or suggestions, please contact us at strabospot@gmail.
    - [ ] Able to delete or copy a Spot? 
 
 
-   - [ ]
-   - [ ]
+ 
