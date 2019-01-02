@@ -1,4 +1,4 @@
-﻿﻿Detailed build steps for StraboSpot Mobile:
+Detailed build steps for StraboSpot Mobile:
 ******************************************************************************************
 
 git clone https://github.com/StraboSpot/strabo-mobile.git
