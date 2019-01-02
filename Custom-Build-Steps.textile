@@ -2,9 +2,10 @@ Detailed build steps for StraboSpot Mobile:
 ******************************************************************************************
 
 git clone https://github.com/StraboSpot/strabo-mobile.git
-rm all .git stuff so it doesn't interfere with ionic git
 
+rm all .git stuff so it doesn't interfere with ionic git
 rm -rf .git*
+
 mv config.xml config.phonegap.xml
 mv config.ionic.xml config.xml
 
@@ -13,7 +14,7 @@ ionic cordova platform add ios
 ionic cordova platform add android
 
 create resources:
-ionic cordova resources (save to github?)
+ionic cordova resources
 
 remove platforms:
 ionic cordova platform remove ios
