@@ -3,30 +3,30 @@ Detailed build steps for StraboSpot Mobile:
 
 git clone https://github.com/StraboSpot/strabo-mobile.git
 
-rm all .git stuff so it doesn't interfere with ionic git
+//rm all .git stuff so it doesn't interfere with ionic git
 rm -rf .git*
 
 mv config.xml config.phonegap.xml
 mv config.ionic.xml config.xml
 
-add platforms:
+//add platforms:
 ionic cordova platform add ios
 ionic cordova platform add android
 
-create resources:
+//create resources:
 ionic cordova resources
 
-remove platforms:
+//remove platforms:
 ionic cordova platform remove ios
 ionic cordova platform remove android
 
-remove console plugin from config.xml, package.json (if exists)
+//remove console plugin from config.xml, package.json (if exists)
 
-fix the ionic icon transparency problem:
+//fix the ionic icon transparency problem:
 brew install imagemagick
 find ./resources/ -name "*.png" -exec convert "{}" -alpha off "{}" \;
 
-change all occurrences of cordova-sqlite-evcore-extbuild-free to cordova-sqlite-storage in config and package.json
+//change all occurrences of cordova-sqlite-evcore-extbuild-free to cordova-sqlite-storage in config and package.json
 
 Follow steps at ionic.io:
 ******************************************************************************************
