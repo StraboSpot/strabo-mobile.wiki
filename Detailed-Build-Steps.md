@@ -1,4 +1,4 @@
-Detailed build steps for StraboSpot Mobile:
+`Detailed build steps for StraboSpot Mobile:
 ******************************************************************************************
 
 git clone https://github.com/StraboSpot/strabo-mobile.git
@@ -42,3 +42,4 @@ Add credential at ionic.io
 Build package
 
 upload ipa to diawi
+`
