@@ -1,7 +1,7 @@
 Detailed build steps for StraboSpot Mobile:
 ******************************************************************************************
 
-git clone https://jasonash:EEprnpVZfMh7ooRmTc4V@github.com/StraboSpot/strabo-mobile.git
+git clone https://github.com/StraboSpot/strabo-mobile.git
 rm all .git stuff so it doesn't interfere with ionic git
 
 rm -rf .git*
