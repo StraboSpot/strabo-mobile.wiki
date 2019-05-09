@@ -37,6 +37,20 @@ Notes:
 	"id":15126785341167
 }
 ```
+## Next, upload your image(s) using the API:
+```
+Due to a file being uploaded, this service accepts multiple POST variables:
+
+Variable Name: "id" - ID of image being uploaded. (required)
+Variable Name: "image_file" - File containing image to be uploaded. (required)
+
+
+Also, please note the the encapsulation type MUST be set to "multipart/form-data".
+
+
+```
+Note: Due to the complexity of using multipart/form-data, a test page has been created to test this service.
+This page can be found at: http://strabospot.org/imageupload.
 ## Next, use datasetspots controller to add spots to dataset...
 `POST https://strabospot.org/db/datasetspots/15126785341167`
 ```json
