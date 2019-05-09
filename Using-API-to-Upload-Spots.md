@@ -38,6 +38,7 @@ Notes:
 }
 ```
 ## Next, upload your image(s) using the API:
+`POST: http://strabospot.org/db/image`
 ```
 Due to a file being uploaded, this service accepts multiple POST variables:
 
