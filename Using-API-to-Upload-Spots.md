@@ -114,6 +114,74 @@ This page can be found at: http://strabospot.org/imageupload.
                }
             ]
          }
+      },
+      {
+         "type":"Feature",
+         "geometry":{
+            "type":"LineString",
+            "coordinates":[
+               [
+                  -97.68078,
+                  38.576966
+               ],
+               [
+                  -97.679372,
+                  38.578238
+               ],
+               [
+                  -97.678595,
+                  38.576184
+               ],
+               [
+                  -97.679723,
+                  38.576018
+               ],
+               [
+                  -97.679839,
+                  38.57462
+               ],
+               [
+                  -97.678316,
+                  38.575165
+               ],
+               [
+                  -97.678195,
+                  38.575119
+               ]
+            ]
+         },
+         "properties":{
+            "date":"2019-05-09T20:26:32.000Z",
+            "time":"2019-05-09T20:26:32.000Z",
+            "id":15574335922005,
+            "name":"Line Spot here",
+            "modified_timestamp":1557433848274,
+            "images":[
+               {
+                  "image_type":"photo",
+                  "id":15574337432107,
+                  "height":3024,
+                  "width":4032
+               }
+            ],
+            "trace":{
+               "trace_feature":true,
+               "trace_quality":"approximate",
+               "trace_type":"bedding"
+            },
+            "samples":[
+               {
+                  "sample_type":"field",
+                  "id":15574338057137,
+                  "label":"My test sample",
+                  "sample_id_name":"Mysampleid",
+                  "main_sampling_purpose":"fabric___micro",
+                  "sample_description":"Sample description",
+                  "material_type":"intact_rock",
+                  "inplaceness_of_sample":"4"
+               }
+            ]
+         }
       }
    ]
 }
